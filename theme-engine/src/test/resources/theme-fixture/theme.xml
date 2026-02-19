@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+    <formatVersion>4</formatVersion>
+
+    <variables>
+        <systemCarouselColor>FF8C00</systemCarouselColor>
+        <primaryFont>./_inc/fonts/test.ttf</primaryFont>
+        <backgroundColor>111317</backgroundColor>
+    </variables>
+
+    <feature supported="carousel">
+        <view name="system">
+            <carousel name="systemcarousel">
+                <type>horizontal</type>
+                <pos>0.0 0.0</pos>
+                <size>1 1</size>
+                <logoScale>1.03</logoScale>
+                <color>${systemCarouselColor}</color>
+                <maxLogoCount>5</maxLogoCount>
+            </carousel>
+
+            <image name="background" extra="true">
+                <pos>0 0</pos>
+                <size>1 1</size>
+                <path>./_inc/images/bg.png</path>
+            </image>
+        </view>
+    </feature>
+
+    <view name="system">
+        <helpsystem name="help">
+            <fontPath>${primaryFont}</fontPath>
+            <fontSize>0.025</fontSize>
+            <pos>0.010 0.98</pos>
+            <textColor>ffffff</textColor>
+            <iconColor>aabbcc</iconColor>
+        </helpsystem>
+    </view>
+
+    <view name="basic">
+        <textlist name="gamelist">
+            <pos>0.23 0.03</pos>
+            <size>0.535 0.9</size>
+            <selectedColor>ff0000</selectedColor>
+            <primaryColor>ffffff</primaryColor>
+            <selectorColor>1c1c1c00</selectorColor>
+            <fontPath>${primaryFont}</fontPath>
+            <fontSize>0.033</fontSize>
+            <alignment>center</alignment>
+            <lineSpacing>1.8</lineSpacing>
+            <selectorHeight>0.05</selectorHeight>
+        </textlist>
+    </view>
+</theme>

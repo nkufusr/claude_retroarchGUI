@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gameList>
+    <game>
+        <path>./Contra.nes</path>
+        <desc>Run and gun action game.</desc>
+        <developer>Konami</developer>
+        <publisher>Konami</publisher>
+        <genre>Action</genre>
+        <players>1-2</players>
+    </game>
+    <game>
+        <path>./Castlevania.nes</path>
+        <desc>Gothic action platformer.</desc>
+        <developer>Konami</developer>
+    </game>
+</gameList>

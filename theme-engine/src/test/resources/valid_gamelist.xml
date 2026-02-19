@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gameList>
+    <game>
+        <path>./Super Mario Bros.nes</path>
+        <name>Super Mario Bros</name>
+        <desc>Classic platformer by Nintendo.</desc>
+        <image>./media/images/Super Mario Bros.png</image>
+        <thumbnail>./media/thumbnails/Super Mario Bros.png</thumbnail>
+        <video>./media/videos/Super Mario Bros.mp4</video>
+        <developer>Nintendo</developer>
+        <publisher>Nintendo</publisher>
+        <genre>Platform</genre>
+        <players>1-2</players>
+        <releasedate>19850913T000000</releasedate>
+        <rating>0.9</rating>
+        <playcount>5</playcount>
+        <lastplayed>20240101T120000</lastplayed>
+    </game>
+    <game>
+        <path>./Legend of Zelda.nes</path>
+        <name>The Legend of Zelda</name>
+        <desc>Action-adventure game set in the kingdom of Hyrule.</desc>
+        <image>./media/images/Legend of Zelda.png</image>
+        <thumbnail>./media/thumbnails/Legend of Zelda.png</thumbnail>
+        <developer>Nintendo</developer>
+        <publisher>Nintendo</publisher>
+        <genre>Action, Adventure</genre>
+        <players>1</players>
+        <releasedate>19860221T000000</releasedate>
+        <rating>0.95</rating>
+        <playcount>3</playcount>
+        <lastplayed>20240115T180000</lastplayed>
+    </game>
+    <game>
+        <path>./Metroid.nes</path>
+        <name>Metroid</name>
+        <desc>Sci-fi action-adventure on planet Zebes.</desc>
+        <image>./media/images/Metroid.png</image>
+        <developer>Nintendo R&amp;D1</developer>
+        <publisher>Nintendo</publisher>
+        <genre>Action, Adventure</genre>
+        <players>1</players>
+        <releasedate>19860806T000000</releasedate>
+        <rating>0.85</rating>
+    </game>
+</gameList>

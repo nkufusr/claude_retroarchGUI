@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gameList>
+    <game>
+        <path>./Tetris (v1).nes</path>
+        <name>Tetris</name>
+        <developer>Nintendo</developer>
+    </game>
+    <game>
+        <path>./Tetris (v2).nes</path>
+        <name>Tetris</name>
+        <developer>Tengen</developer>
+    </game>
+    <game>
+        <path>./Tetris (v3).nes</path>
+        <name>Tetris</name>
+        <developer>BPS</developer>
+    </game>
+</gameList>
